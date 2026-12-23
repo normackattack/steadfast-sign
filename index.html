@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Steadfast Electric | Review and sign</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#ffffff; --page:#e8edf3; --ink:#001741; --muted:#51607a; --rule:#c3ccd9;
+  --accent:#f18a21; --accent-ink:#001741; --sign:#ffec8c; --ok:#2e7d32; --bad:#b3261e; --focus:#0b5cad;
+  --display:"Barlow Condensed","Arial Narrow",sans-serif;
+  --body:"IBM Plex Sans",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,monospace;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{margin:0}
+body{background:var(--page);color:var(--ink);font:15px/1.45 var(--body);padding:16px 12px 48px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.sheet{max-width:820px;margin:0 auto;background:var(--paper);border:1px solid var(--rule);box-shadow:0 10px 28px rgba(0,0,0,.08)}
+.band{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;align-items:flex-start;padding:20px 24px 14px;border-bottom:4px solid var(--accent)}
+.band h1{margin:0;line-height:0}
+.band h1 img{height:56px;width:auto;max-width:100%}
+.band p{margin:8px 0 0;color:var(--muted);font-size:13px}
+.kind{text-align:right}
+.kind b{display:block;font:700 26px/1 var(--display);letter-spacing:.08em;text-transform:uppercase}
+.kind span{display:block;font:500 13px var(--mono);color:var(--muted);margin-top:4px;overflow-wrap:anywhere}
+section{padding:16px 24px;border-bottom:1px solid var(--rule)}
+h2{margin:0 0 10px;font:600 16px/1 var(--display);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 20px}
+.two p{margin:0;white-space:pre-line}
+.tablewrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse}
+.sub{display:none;font-size:13px;color:var(--muted);font-family:var(--mono)}
+th{font:600 13px/1 var(--display);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-align:left;padding:0 6px 8px}
+td{padding:7px 6px;border-top:1px solid var(--rule);vertical-align:top}
+.n{text-align:right;font-family:var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+.totals{margin:14px 0 0 auto;width:min(100%,320px);display:grid;grid-template-columns:1fr auto;gap:5px 12px}
+.totals .grand{border-top:2px solid var(--ink);padding-top:6px;font:700 20px var(--display);letter-spacing:.06em;text-transform:uppercase}
+.totals .mat{font-weight:700}
+.totals .grand.n{font:700 19px var(--mono)}
+.note{font-weight:600;margin:12px 0 0}
+.small{font-size:13px;color:var(--muted)}
+.small p{margin:0 0 6px;white-space:pre-line}
+.signarea{background:#fff}
+.photos{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.photos figure{margin:0}
+.photos img{width:100%;height:auto;border:1px solid var(--rule);border-radius:3px;display:block}
+.files{display:flex;flex-direction:column;gap:8px}
+.files .file{display:flex;gap:10px;align-items:center;flex-wrap:wrap;border:1px solid var(--rule);border-radius:3px;padding:10px 12px}
+.files .file b{flex:1 1 200px;font-weight:600;overflow-wrap:anywhere}
+.files .file span{font-size:12px;color:var(--muted)}
+.photos figcaption{font-size:12px;color:var(--muted);margin-top:4px;overflow-wrap:anywhere}
+.pad{position:relative;border:2px solid var(--accent);background:var(--sign);border-radius:4px;height:160px;touch-action:none}
+.pad canvas{width:100%;height:100%;display:block;cursor:crosshair}
+.pad .tag{position:absolute;left:10px;top:8px;font:700 14px var(--display);letter-spacing:.1em;color:#5a4500;pointer-events:none}
+.pad .line{position:absolute;left:12px;right:12px;bottom:30px;border-top:1px solid #333;pointer-events:none}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:10px}
+label.f{display:flex;flex-direction:column;gap:4px;flex:1 1 220px}
+label.f span{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+input[type=text]{font:inherit;font-size:16px;color:var(--ink);background:#fff7cf;border:2px solid var(--accent);border-radius:4px;padding:9px 10px;width:100%}
+.agree{display:flex;gap:10px;align-items:flex-start;margin-top:12px;font-size:14px}
+.agree input{width:22px;height:22px;margin:0;flex:none}
+.btn{font:600 15px var(--body);border:1px solid var(--ink);background:transparent;color:var(--ink);padding:10px 16px;border-radius:4px;cursor:pointer}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);font-size:17px;padding:13px 22px}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.msg{padding:18px 24px;font-size:15px}
+.msg.ok{background:#e8f3e9;border-left:5px solid var(--ok)}
+.msg.bad{background:#fbe9e7;border-left:5px solid var(--bad)}
+.msg h3{margin:0 0 6px;font:700 22px var(--display);letter-spacing:.04em;text-transform:uppercase}
+.signed img{max-width:300px;width:100%;height:auto;background:#fff;border:1px solid var(--rule)}
+.foot{padding:12px 24px;font-size:12px;color:var(--muted)}
+@media (max-width:560px){
+  .two{grid-template-columns:1fr}
+  .band,section,.msg,.foot{padding-left:14px;padding-right:14px}
+  .kind{text-align:left}
+  .qp{display:none}
+  .sub{display:block}
+}
+</style>
+</head>
+<body>
+<main class="sheet">
+  <header class="band">
+    <div>
+      <h1><img src="data:image/png;base64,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" width="250" height="56" alt="Steadfast Electric"></h1>
+      <p>Louisville, Kentucky &nbsp;|&nbsp; 502-717-1499 &nbsp;|&nbsp; Cameronw@steadfastelec.com<br>Alternate contact: Cameron Witt, 812-913-8830</p>
+    </div>
+    <div class="kind"><b id="kind">Loading</b><span id="meta"></span></div>
+  </header>
+
+  <div class="msg" id="status" role="status" aria-live="polite">Loading your document.</div>
+
+  <div id="docView" hidden>
+    <section>
+      <div class="two">
+        <div><h2>Client</h2><p id="client"></p></div>
+        <div><h2>Job site</h2><p id="site"></p></div>
+      </div>
+    </section>
+    <section id="scopeSec"><h2>Scope of work</h2><p id="scope" style="margin:0;white-space:pre-line"></p></section>
+    <section>
+      <h2>Work and pricing</h2>
+      <div class="tablewrap"><table>
+        <thead><tr><th>Item</th><th class="n qp">Qty</th><th class="n qp">Price each</th><th class="n">Total</th></tr></thead>
+        <tbody id="items"></tbody>
+      </table></div>
+      <div class="totals" id="totals"></div>
+      <p class="note" id="modeNote"></p>
+    </section>
+    <section class="small">
+      <h2>Exclusions, notes and terms</h2>
+      <p id="stdExcl"></p>
+      <p id="excl"></p>
+      <p id="notes"></p>
+      <p id="terms"></p>
+    </section>
+
+    <section id="photoSec" hidden><h2>Photos</h2><div class="photos" id="photos"></div></section>
+    <section id="fileSec" hidden><h2>Documents</h2><div class="files" id="files"></div></section>
+
+    <section class="signarea" id="signSec" hidden>
+      <h2 id="apprH">Approve and sign</h2>
+      <p id="apprP" style="margin:0 0 12px"></p>
+      <div class="pad"><canvas id="pad" aria-label="Sign here with your finger or mouse"></canvas><div class="tag">SIGN HERE</div><div class="line"></div></div>
+      <div class="row"><button type="button" class="btn" id="clear">Clear signature</button><span class="small" id="dateLine"></span></div>
+      <div class="row"><label class="f"><span>Your full name</span><input type="text" id="name" autocomplete="name" maxlength="120"></label></div>
+      <label class="agree"><input type="checkbox" id="agree"><span id="agreeText">I approve the scope of work and pricing above.</span></label>
+      <div class="row"><button type="button" class="btn primary" id="submit" disabled>Approve and sign</button><span class="small" id="submitState" role="status" aria-live="polite"></span></div>
+    </section>
+
+    <section class="signed" id="signedSec" hidden>
+      <h2>Client signature</h2>
+      <img id="sigImg" alt="Client signature">
+      <p id="signedLine" style="margin:8px 0 0"></p>
+      <div class="row"><button type="button" class="btn primary" id="download">Download signed copy (PDF)</button><span class="small" id="dlState"></span></div>
+    </section>
+
+    <section id="conSec">
+      <h2>Steadfast Electric LLC</h2>
+      <img id="conSig" alt="Steadfast Electric signature" style="max-width:220px;width:100%;height:auto" hidden>
+      <p id="conLine" style="margin:4px 0 0"></p>
+    </section>
+  </div>
+  <div class="foot">Questions? Call 502-717-1499 or email Cameronw@steadfastelec.com. You can also call or text Cameron Witt at 812-913-8830.</div>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
+<script>
+(function(){
+  var SUPABASE_URL='https://pznqznmomreivwtxuwxf.supabase.co';
+  var SUPABASE_KEY='sb_publishable_VVCHUf-0DUOvF-SeLZQHlQ_HnC90MtG';
+  var $=function(id){return document.getElementById(id)};
+  var fmt=new Intl.NumberFormat('en-US',{style:'currency',currency:'USD'});
+  var token=new URLSearchParams(location.search).get('t')||'';
+  var data=null,doc=null;
+
+  function num(v){var n=parseFloat(v);return isFinite(n)?n:0}
+  function longDate(s){if(!s)return '';var p=String(s).slice(0,10).split('-');return new Date(+p[0],+p[1]-1,+p[2]).toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'})}
+  function todayISO(){var d=new Date();return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2)}
+  function status(cls,title,text){
+    var s=$('status');s.className='msg'+(cls?' '+cls:'');s.textContent='';s.hidden=false;
+    if(title){var h=document.createElement('h3');h.textContent=title;s.appendChild(h)}
+    var p=document.createElement('div');p.textContent=text;s.appendChild(p);
+  }
+  async function rpc(fn,body){
+    var r=await fetch(SUPABASE_URL+'/rest/v1/rpc/'+fn,{method:'POST',headers:{'apikey':SUPABASE_KEY,'Content-Type':'application/json'},body:JSON.stringify(body)});
+    if(!r.ok)throw new Error('http '+r.status);
+    return r.json();
+  }
+
+  /* ---------- render the document ---------- */
+  function render(){
+    var m=doc.mode||'Estimate';
+    $('kind').textContent=m;
+    document.title='Steadfast Electric | '+m+' '+(doc.jobNo||'');
+    $('meta').textContent='Job no. '+(doc.jobNo||'')+'  |  '+(doc.dateText||longDate(doc.docDate))+(doc.refNo?'  |  Amends job '+doc.refNo:'');
+    var c=doc.client||{},s=doc.site||{};
+    $('client').textContent=[c.name,c.addr,c.city,c.phone,c.email].filter(Boolean).join('\n')||'-';
+    $('site').textContent=[s.addr,s.city].filter(Boolean).join('\n')||'-';
+    if(doc.scope){$('scope').textContent=doc.scope}else{$('scopeSec').hidden=true}
+    var tb=$('items');tb.textContent='';
+    (doc.items||[]).forEach(function(it){
+      var tr=document.createElement('tr');
+      var td0=document.createElement('td');td0.textContent=it.d||'-';
+      var sub=document.createElement('span');sub.className='sub';sub.textContent=it.q+' x '+fmt.format(num(it.p));td0.appendChild(sub);tr.appendChild(td0);
+      [String(it.q),fmt.format(num(it.p)),fmt.format(num(it.t))].forEach(function(v,i){var td=document.createElement('td');td.textContent=v;td.className=i<2?'n qp':'n';tr.appendChild(td)});
+      tb.appendChild(tr);
+    });
+    if(!(doc.items||[]).length){var tr=document.createElement('tr'),td=document.createElement('td');td.colSpan=4;td.textContent='No line items listed.';tr.appendChild(td);tb.appendChild(tr)}
+    var t=$('totals');t.textContent='';
+    function row(a,b,cls){var x=document.createElement('div'),y=document.createElement('div');x.textContent=a;y.textContent=b;y.className='n';if(cls){x.className=cls;y.className='n '+cls}t.appendChild(x);t.appendChild(y)}
+    row('Subtotal',fmt.format(num(doc.subtotal)));
+    if(num(doc.taxPct))row('Sales tax ('+num(doc.taxPct)+'%)',fmt.format(num(doc.tax)));
+    row('Total',fmt.format(num(doc.total)),'grand');
+    if(doc.matTbd)row('Plus materials','TBD','mat');
+    if(num(doc.deposit)){row('Deposit received','-'+fmt.format(num(doc.deposit)));row('Balance due',fmt.format(num(doc.balance)))}
+    $('modeNote').textContent=doc.modeNote||'';
+    $('stdExcl').textContent='Exclusions: '+(doc.stdExcl||'');
+    $('excl').textContent='Special exclusions: '+(doc.excl||'N/A');
+    if(doc.notes&&doc.notes.toUpperCase()!=='N/A')$('notes').textContent='Notes: '+doc.notes;else $('notes').hidden=true;
+    $('terms').textContent='Terms: '+(doc.terms||'');
+    var con=doc.contractor||{};
+    if(con.sig&&/^data:image\/png;base64,/.test(con.sig)){$('conSig').src=con.sig;$('conSig').hidden=false}
+    $('conLine').textContent=[con.name,con.dateText].filter(Boolean).join('  |  ');
+    $('apprH').textContent=m==='Change order'?'Approve this change':'Approve and sign';
+    $('apprP').textContent=doc.approvalText||'';
+    $('agreeText').textContent=(m==='Change order'?'I approve the added or changed work and price change above.':'I approve the scope of work and pricing above.')+(doc.matTbd?' I understand material cost is not included and will be billed in addition.':'');
+    var ph=(doc.photos||[]).filter(function(p){return p&&/^data:image\/jpeg;base64,/.test(p.data||'')});
+    if(ph.length){
+      var box=$('photos');box.textContent='';
+      ph.forEach(function(p){var f=document.createElement('figure'),im=document.createElement('img'),c=document.createElement('figcaption');im.src=p.data;im.alt=p.name||'Job photo';c.textContent=p.name||'';f.appendChild(im);f.appendChild(c);box.appendChild(f)});
+      $('photoSec').hidden=false;
+    }
+    var fl=(doc.files||[]).filter(function(f){return f&&typeof f.idx==='number'});
+    if(fl.length){
+      var fb=$('files');fb.textContent='';
+      fl.forEach(function(f){
+        var row=document.createElement('div');row.className='file';
+        var nm=document.createElement('b');nm.textContent=f.name||'Document';
+        var bt=document.createElement('button');bt.type='button';bt.className='btn';bt.textContent='Open';
+        var st=document.createElement('span');
+        bt.addEventListener('click',async function(){
+          bt.disabled=true;st.textContent='Loading...';
+          try{
+            var bytes=await fileBytes(f.idx);
+            saveBlob(new Blob([bytes],{type:'application/pdf'}),f.name||'Document.pdf');
+            st.textContent='';
+          }catch(_){st.textContent='Could not open this document. Reload the page and try again.'}
+          bt.disabled=false;
+        });
+        row.appendChild(nm);row.appendChild(bt);row.appendChild(st);fb.appendChild(row);
+      });
+      $('fileSec').hidden=false;
+    }
+    $('docView').hidden=false;
+  }
+
+  /* ---------- shared documents (PDFs) ---------- */
+  var fileCache={};
+  async function fileBytes(idx){
+    if(fileCache[idx])return fileCache[idx];
+    var r=await rpc('sf_get_sign_file',{p_token:token,p_idx:idx});
+    if(!r||!r.data)throw new Error('missing');
+    var bin=atob(r.data),u=new Uint8Array(bin.length);
+    for(var i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);
+    fileCache[idx]=u;return u;
+  }
+  function saveBlob(blob,name){
+    var u=URL.createObjectURL(blob),a=document.createElement('a');
+    a.href=u;a.download=name;a.rel='noopener';document.body.appendChild(a);a.click();a.remove();
+    setTimeout(function(){URL.revokeObjectURL(u)},60000);
+  }
+
+  function showSigned(){
+    $('signSec').hidden=true;$('signedSec').hidden=false;
+    if(data.signature&&/^data:image\/png;base64,/.test(data.signature))$('sigImg').src=data.signature;
+    $('signedLine').textContent='Signed by '+(data.signer_name||'')+' on '+longDate(data.signer_date);
+  }
+
+  /* ---------- signature pad ---------- */
+  var c=$('pad'),ctx=c.getContext('2d'),drawing=false,last=null,dirty=false;
+  function size(){
+    var r=c.getBoundingClientRect(),ratio=window.devicePixelRatio||1;if(!r.width)return;
+    var keep=dirty?c.toDataURL():null;
+    c.width=Math.round(r.width*ratio);c.height=Math.round(r.height*ratio);
+    ctx.setTransform(ratio,0,0,ratio,0,0);ctx.lineWidth=2.4;ctx.lineCap='round';ctx.lineJoin='round';ctx.strokeStyle='#111';
+    if(keep){var img=new Image();img.onload=function(){ctx.drawImage(img,0,0,r.width,r.height)};img.src=keep}
+  }
+  function pt(e){var r=c.getBoundingClientRect();return {x:e.clientX-r.left,y:e.clientY-r.top}}
+  c.addEventListener('pointerdown',function(e){drawing=true;last=pt(e);dirty=true;try{c.setPointerCapture(e.pointerId)}catch(_){}ctx.beginPath();ctx.moveTo(last.x,last.y);ctx.lineTo(last.x+.01,last.y+.01);ctx.stroke();e.preventDefault();check()});
+  c.addEventListener('pointermove',function(e){if(!drawing)return;var p=pt(e);ctx.beginPath();ctx.moveTo(last.x,last.y);ctx.lineTo(p.x,p.y);ctx.stroke();last=p});
+  ['pointerup','pointercancel','pointerleave'].forEach(function(ev){c.addEventListener(ev,function(){drawing=false})});
+  $('clear').addEventListener('click',function(){ctx.save();ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,c.width,c.height);ctx.restore();dirty=false;check()});
+  window.addEventListener('resize',size);
+  function sigPNG(){
+    var t=document.createElement('canvas');t.width=600;t.height=Math.round(600*c.height/c.width);
+    t.getContext('2d').drawImage(c,0,0,t.width,t.height);return t.toDataURL('image/png');
+  }
+  function check(){$('submit').disabled=!(dirty&&$('name').value.trim().length>=2&&$('agree').checked)}
+  $('name').addEventListener('input',check);$('agree').addEventListener('change',check);
+
+  $('submit').addEventListener('click',async function(){
+    var b=this;b.disabled=true;$('submitState').textContent='Sending your signature.';
+    var png=sigPNG(),nm=$('name').value.trim();
+    try{
+      var r=await rpc('sf_submit_signature',{p_token:token,p_name:nm,p_signature:png,p_agent:navigator.userAgent});
+      if(r&&r.ok){
+        data.status='signed';data.signature=png;data.signer_name=nm;data.signer_date=r.signer_date||todayISO();
+        showSigned();
+        status('ok','Signed. Thank you.','Steadfast Electric has your signed '+(doc.mode||'estimate').toLowerCase()+'. Download a copy below for your records.');
+        window.scrollTo(0,0);
+      }else{
+        var e=r&&r.error;
+        $('submitState').textContent=e==='name'?'Enter your full name.':e==='signature'?'Sign in the yellow box, then try again.':e==='signed'?'This document was already signed.':e==='void'?'This link was replaced by a newer version. Use the newest link from Steadfast Electric.':'Could not save your signature. Try again, or call 502-717-1499.';
+        b.disabled=false;
+      }
+    }catch(_){$('submitState').textContent='No connection. Check your internet and try again.';b.disabled=false}
+  });
+
+  /* ---------- signed PDF ---------- */
+  function buildPDF(){
+    var J=window.jspdf&&window.jspdf.jsPDF;if(!J)throw new Error('nolib');
+    var pdf=new J({unit:'pt',format:'letter'}),m=doc.mode||'Estimate',no=doc.jobNo||'';
+    var L=40,R=572,W=R-L,y=36,BOTTOM=752;
+    function ensure(h){if(y+h>BOTTOM){pdf.addPage();y=40}}
+    function font(st,sz,g){pdf.setFont('helvetica',st);pdf.setFontSize(sz);pdf.setTextColor(g==null?20:g)}
+    function label(s){font('bold',7.5,110);pdf.text(s.toUpperCase(),L,y);y+=10;font('normal',9.5)}
+    function lines(text,sz,lead){font('normal',sz);pdf.splitTextToSize(text,W).forEach(function(ln){ensure(lead);pdf.text(ln,L,y);y+=lead})}
+    pdf.addImage(document.querySelector('.band h1 img').src,'PNG',L,y-3,121,27);
+    font('normal',8,90);pdf.text('Louisville, Kentucky   |   502-717-1499   |   Cameronw@steadfastelec.com   |   Alternate: Cameron Witt 812-913-8830',L,y+36);
+    font('bold',16);pdf.setTextColor(0,23,65);pdf.text(m.toUpperCase(),R,y+11,{align:'right'});
+    font('normal',9);pdf.text('Job no. '+no,R,y+24,{align:'right'});
+    pdf.text(doc.dateText||longDate(doc.docDate),R,y+36,{align:'right'});
+    if(doc.refNo)pdf.text('Amends job no. '+doc.refNo,R,y+48,{align:'right'});
+    y+=doc.refNo?54:43;pdf.setDrawColor(241,138,33);pdf.setLineWidth(1.8);pdf.line(L,y,R,y);y+=14;
+    var cl=doc.client||{},st=doc.site||{};
+    var a=[cl.name,cl.addr,cl.city,[cl.phone,cl.email].filter(Boolean).join('   |   ')].filter(Boolean),b=[st.addr,st.city].filter(Boolean),top=y;
+    font('bold',7.5,110);pdf.text('CLIENT',L,y);pdf.text('JOB SITE',L+W/2,y);y+=11;font('normal',9.5);
+    a.forEach(function(s,i){pdf.text(pdf.splitTextToSize(s,W/2-12)[0],L,y+i*11)});
+    b.forEach(function(s,i){pdf.text(pdf.splitTextToSize(s,W/2-12)[0],L+W/2,y+i*11)});
+    y=top+11+11*Math.max(a.length,b.length,1)+6;
+    if(doc.scope){ensure(24);label('Scope of work');lines(doc.scope,9.5,11.5);y+=5}
+    ensure(32);pdf.setFillColor(229,235,243);pdf.rect(L,y-9,W,13,'F');
+    font('bold',7.5,80);pdf.text('ITEM',L+5,y);pdf.text('QTY',L+370,y,{align:'right'});pdf.text('PRICE EACH',L+450,y,{align:'right'});pdf.text('TOTAL',R-5,y,{align:'right'});
+    y+=15;font('normal',9.5);pdf.setDrawColor(210);pdf.setLineWidth(.4);
+    (doc.items||[]).forEach(function(r){
+      var ls=pdf.splitTextToSize(r.d||'-',330),h=ls.length*11+3;ensure(h+2);
+      pdf.text(ls,L+5,y);pdf.text(String(r.q),L+370,y,{align:'right'});pdf.text(fmt.format(num(r.p)),L+450,y,{align:'right'});pdf.text(fmt.format(num(r.t)),R-5,y,{align:'right'});
+      y+=h;pdf.line(L,y-8,R,y-8);
+    });
+    var tl=[['Subtotal',fmt.format(num(doc.subtotal))]];
+    if(num(doc.taxPct))tl.push(['Sales tax ('+num(doc.taxPct)+'%)',fmt.format(num(doc.tax))]);
+    ensure(tl.length*12+44);y+=4;
+    tl.forEach(function(t){font('normal',9.5);pdf.text(t[0],R-100,y,{align:'right'});pdf.text(t[1],R-5,y,{align:'right'});y+=12});
+    pdf.setDrawColor(20);pdf.setLineWidth(1);pdf.line(R-200,y-8,R,y-8);y+=4;
+    font('bold',11.5);pdf.text('TOTAL',R-100,y,{align:'right'});pdf.text(fmt.format(num(doc.total)),R-5,y,{align:'right'});y+=14;
+    if(doc.matTbd){font('bold',10);pdf.text('Plus materials',R-100,y,{align:'right'});pdf.text('TBD',R-5,y,{align:'right'});y+=13}
+    if(num(doc.deposit)){
+      font('normal',9.5);pdf.text('Deposit received',R-100,y,{align:'right'});pdf.text('-'+fmt.format(num(doc.deposit)),R-5,y,{align:'right'});y+=12;
+      font('bold',10);pdf.text('Balance due',R-100,y,{align:'right'});pdf.text(fmt.format(num(doc.balance)),R-5,y,{align:'right'});y+=12;
+    }
+    y+=2;font('bold',9);pdf.splitTextToSize(doc.modeNote||'',W).forEach(function(ln){ensure(11);pdf.text(ln,L,y);y+=11});y+=7;
+    ensure(34);label('Exclusions (not included in this price)');lines(doc.stdExcl||'',8.5,10.5);lines('Special exclusions: '+(doc.excl||'N/A'),8.5,10.5);y+=5;
+    if(doc.notes&&doc.notes.toUpperCase()!=='N/A'){ensure(24);label('Notes');lines(doc.notes,8.5,10.5);y+=5}
+    if(doc.terms){ensure(24);label('Terms');lines(doc.terms,8.5,10.5);y+=5}
+    ensure(120);label(m==='Change order'?'Client approval of change':'Client approval of scope');lines(doc.approvalText||'',8.5,10.5);y+=6;
+    var by=y;
+    pdf.setDrawColor(150);pdf.setLineWidth(.6);pdf.rect(L,by,250,40);
+    try{pdf.addImage(data.signature,'PNG',L+3,by+3,244,34)}catch(_){}
+    font('normal',7.5,90);pdf.text('Client signature',L,by+49);
+    font('normal',7.5,90);pdf.text('Printed name',L+262,by+10);pdf.text('Date signed',L+422,by+10);
+    font('normal',10);pdf.text(data.signer_name||'',L+262,by+26);pdf.text(longDate(data.signer_date),L+422,by+26);
+    var cy=by+58,con=doc.contractor||{};
+    if(con.sig){try{pdf.addImage(con.sig,'PNG',L,cy,130,26)}catch(_){}}
+    pdf.setDrawColor(90);pdf.setLineWidth(.5);pdf.line(L,cy+28,L+250,cy+28);
+    font('normal',7.5,90);pdf.text('Steadfast Electric LLC',L,cy+37);
+    font('normal',9.5);if(con.name)pdf.text(con.name,L+262,cy+24);if(con.dateText)pdf.text(con.dateText,L+422,cy+24);
+    y=cy+50;ensure(14);font('normal',8,110);
+    pdf.text('Signed electronically through Steadfast Electric LLC on '+new Date(data.signed_at||Date.now()).toLocaleString('en-US',{dateStyle:'long',timeStyle:'short'})+'.',L,y);
+    var ph=(doc.photos||[]).filter(function(p){return p&&/^data:image\/jpeg;base64,/.test(p.data||'')});
+    if(ph.length){
+      pdf.addPage();y=40;label('Photos');y+=4;
+      var cw=(W-14)/2,col=0,rowH=0;
+      ph.forEach(function(p){
+        var dims={w:1,h:1};try{dims=pdf.getImageProperties(p.data);dims={w:dims.width,h:dims.height}}catch(_){}
+        var h=Math.min(cw*dims.h/dims.w,300),w=h*dims.w/dims.h;
+        if(col===0&&y+h+16>BOTTOM){pdf.addPage();y=40}
+        var x=L+col*(cw+14);
+        try{pdf.addImage(p.data,'JPEG',x,y,w,h)}catch(_){}
+        font('normal',7.5,90);pdf.text(pdf.splitTextToSize(p.name||'',cw)[0]||'',x,y+h+9);
+        rowH=Math.max(rowH,h+18);
+        if(col===1){y+=rowH;rowH=0;col=0}else col=1;
+      });
+    }
+    var n=pdf.getNumberOfPages();
+    for(var i=1;i<=n;i++){pdf.setPage(i);font('normal',7.5,120);pdf.text('Steadfast Electric   |   '+m+' '+no+'   |   Signed',L,774);pdf.text('Page '+i+' of '+n,R,774,{align:'right'})}
+    return pdf;
+  }
+  $('download').addEventListener('click',async function(){
+    var b=this;
+    try{
+      var pdf=buildPDF(),nm=(doc.client&&doc.client.name||'').replace(/[^A-Za-z0-9 ]+/g,'').trim();
+      var fname='Steadfast Electric '+(doc.mode||'Estimate')+' '+String(doc.jobNo||'').replace(/[\\/:*?"<>|]+/g,'-')+(nm?' '+nm:'')+' signed.pdf';
+      var fl=(doc.files||[]).filter(function(f){return f&&typeof f.idx==='number'});
+      if(!fl.length||!window.PDFLib){pdf.save(fname);$('dlState').textContent=fl.length?'The documents could not be added. Download them from the Documents section.':'';return}
+      b.disabled=true;$('dlState').textContent='Adding the documents...';
+      var out=await PDFLib.PDFDocument.load(pdf.output('arraybuffer')),miss=0;
+      for(var i=0;i<fl.length;i++){
+        try{
+          var src=await PDFLib.PDFDocument.load(await fileBytes(fl[i].idx),{ignoreEncryption:true});
+          (await out.copyPages(src,src.getPageIndices())).forEach(function(pg){out.addPage(pg)});
+        }catch(_){miss++}
+      }
+      saveBlob(new Blob([await out.save()],{type:'application/pdf'}),fname);
+      $('dlState').textContent=miss?miss+' document'+(miss===1?' was':'s were')+' left out. Download '+(miss===1?'it':'them')+' from the Documents section.':'';
+    }catch(_){$('dlState').textContent='Could not make the PDF. Reload the page and try again.'}
+    b.disabled=false;
+  });
+
+  /* ---------- start ---------- */
+  async function start(){
+    if(!/^[a-f0-9]{32,64}$/.test(token)){status('bad','Link not complete','This link is missing part of its address. Open it again from the email Steadfast Electric sent you.');$('kind').parentNode.style.display='none';return}
+    try{data=await rpc('sf_get_sign_request',{p_token:token})}
+    catch(_){status('bad','Could not load','The document could not be loaded. Check your internet connection and reload this page. If it still fails, call 502-717-1499.');$('kind').parentNode.style.display='none';return}
+    if(!data||data.status==='missing'){status('bad','Link not found','This signing link does not exist. Open it again from the email Steadfast Electric sent you.');$('kind').parentNode.style.display='none';return}
+    if(data.status==='void'){status('bad','Link replaced','Steadfast Electric sent a newer version of job '+(data.job_no||'')+'. Use the link in the newest email.');$('kind').parentNode.style.display='none';return}
+    doc=data.doc||{};render();
+    if(data.status==='signed'){showSigned();status('ok','Already signed','This document was signed on '+longDate(data.signer_date)+'. You can download a copy below.')}
+    else if(doc.mode==='Invoice'){$('status').hidden=true}
+    else{
+      $('signSec').hidden=false;$('dateLine').textContent='Date: '+longDate(todayISO());
+      status('','Review and sign','Check the details below, then sign in the yellow box at the bottom, type your name, and press Approve and sign.');
+      size();
+    }
+  }
+  start();
+})();
+</script>
+</body>
+</html>
